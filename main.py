@@ -13,6 +13,12 @@ assert "\n" not in TEXT
 BIRTHDAY_GATE = 200
 assert len(TEXT) < BIRTHDAY_GATE
 
+# Second revision, same morning: the semicolon does the lying,
+# turning a confession into a claim of private celebration. The
+# ceiling gets the final word because it is the only audience
+# a 3 a.m. panic ever actually performs for, every single time.
+assert "3 a.m." in TEXT
+
 
 def main():
     os.makedirs("/output", exist_ok=True)
